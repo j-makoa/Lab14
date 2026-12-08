@@ -1,0 +1,15 @@
+# build output
+Server
+Client
+*.o
+*.out
+
+# run output (turned in on Canvas, not Git)
+*.log
+*.pdf
+transcript*.txt
+
+# editor / OS files
+.vscode/
+*.swp
+.DS_Store
